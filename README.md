@@ -1,0 +1,1 @@
+# snapstyle-auth1
